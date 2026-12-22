@@ -2,7 +2,7 @@ name: Release
 
 # The whole release procedure is one manual run of this workflow:
 #
-#     gh workflow run release.yml --repo uaro-radio/wsjt-z --ref master
+#     gh workflow run release.yml --repo CyberDevSpace/wsjt-z --ref master
 #
 # The tag is what a green build earns, not what starts one. Nothing is tagged
 # and nothing is published until all five installers exist, so a release that

@@ -43,8 +43,8 @@ CAboutDlg::CAboutDlg(QWidget *parent) :
     "direct connection to uahamaward.com for logged contacts.<br />"
     "Report problems with those to the fork, not to the WSJT-Z<br />"
     "or WSJT-X teams:<br />"
-    "<a href=\"https://github.com/uaro-radio/wsjt-z\">"
-    "https://github.com/uaro-radio/wsjt-z</a><br /><br />"
+    "<a href=\"https://github.com/CyberDevSpace/wsjt-z\">"
+    "https://github.com/CyberDevSpace/wsjt-z</a><br /><br />"
 
     "<a href=" TO_STRING__ (PROJECT_HOMEPAGE) ">"
     "<img src=\":/icon_128x128.png\" /></a>"

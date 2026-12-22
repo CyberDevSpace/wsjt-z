@@ -14,8 +14,8 @@ way.
 
 | | What it is | Where |
 |---|---|---|
-| **This repo** | Fork of WSJT-Z (WSJT-X 3.0.0 base + mod 2.0.21) | `uaro-radio/wsjt-z` |
-| **WSJT-X fork** | The same features on upstream WSJT-X 3.0.2 | `uaro-radio/wsjtx` |
+| **This repo** | Fork of WSJT-Z (WSJT-X 3.0.0 base + mod 2.0.21) | `CyberDevSpace/wsjt-z` |
+| **WSJT-X fork** | The same features on upstream WSJT-X 3.0.2 | `CyberDevSpace/wsjtx` |
 | **The platform** | The award site the two talk to | `PetroOstapuk/UaHamAward` |
 
 The two forks are **siblings, not a chain.** `UaHam/` is almost identical in
@@ -114,7 +114,7 @@ Nothing decides when to release except the release commit.
 To release without waiting for CI, or to re-run one by hand:
 
 ```sh
-gh workflow run release.yml --repo uaro-radio/wsjt-z --ref master
+gh workflow run release.yml --repo CyberDevSpace/wsjt-z --ref master
 ```
 
 **CI runs on master.** It used to name `feat/uaham-integration`, the
@@ -287,7 +287,7 @@ already has one, but they burn half an hour of CI each and leave cancelled runs
 in the history. Before force-pushing tags:
 
 ```sh
-gh workflow disable Release --repo uaro-radio/wsjt-z   # and enable it again afterwards
+gh workflow disable Release --repo CyberDevSpace/wsjt-z   # and enable it again afterwards
 ```
 
 **cty.dat entity ids are line numbers** and are renumbered by every update, so
@@ -335,7 +335,7 @@ their neighbours, producing valid XML and nonsense text.
   the work lands, the name does not. Check with:
 
   ```sh
-  gh api repos/uaro-radio/wsjt-z/commits/HEAD --jq '.author.login // "NOT LINKED"'
+  gh api repos/CyberDevSpace/wsjt-z/commits/HEAD --jq '.author.login // "NOT LINKED"'
   ```
 
   If that prints `NOT LINKED`, the address in `git config user.email` is
@@ -353,7 +353,7 @@ their neighbours, producing valid XML and nonsense text.
   But this repository **is** a GitHub fork of `sq9fve/wsjt-z`, and `gh pr
   create` in a fork defaults its base to the **parent's** default branch. A
   pull request meant for our own `master` will be aimed at upstream unless
-  `--repo uaro-radio/wsjt-z` is given. Merge locally and push to `origin`
+  `--repo CyberDevSpace/wsjt-z` is given. Merge locally and push to `origin`
   instead; the CI publishes nothing anywhere else, and nothing under
   `.github/workflows/` names another repository.
 - Keep `UaHam/` in step with the WSJT-X fork; write the feature there first.
